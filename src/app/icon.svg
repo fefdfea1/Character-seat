@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="캐릭터 작성 시트">
+  <defs>
+    <linearGradient id="parch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2E4C6"/>
+      <stop offset="0.55" stop-color="#E4D0A6"/>
+      <stop offset="1" stop-color="#C7A971"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#573A15"/>
+      <stop offset="0.34" stop-color="#D3A75E"/>
+      <stop offset="0.5" stop-color="#EFCE8C"/>
+      <stop offset="0.7" stop-color="#9A6E2E"/>
+      <stop offset="1" stop-color="#573A15"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="13" fill="#241A12"/>
+
+  <!-- 양피지 -->
+  <rect x="17" y="12" width="30" height="40" fill="url(#parch)"/>
+
+  <!-- 새겨진 글 -->
+  <g fill="#3B2A17" opacity="0.72">
+    <rect x="22" y="21" width="20" height="2.4" rx="1.2"/>
+    <rect x="22" y="27" width="20" height="2.4" rx="1.2"/>
+    <rect x="22" y="33" width="14" height="2.4" rx="1.2"/>
+    <rect x="22" y="39" width="17" height="2.4" rx="1.2"/>
+  </g>
+
+  <!-- 두루마리 축 -->
+  <rect x="12" y="7" width="40" height="9" rx="4.5" fill="url(#wood)"/>
+  <rect x="12" y="48" width="40" height="9" rx="4.5" fill="url(#wood)"/>
+  <circle cx="12.5" cy="11.5" r="3.4" fill="#B98A46"/>
+  <circle cx="51.5" cy="11.5" r="3.4" fill="#B98A46"/>
+  <circle cx="12.5" cy="52.5" r="3.4" fill="#B98A46"/>
+  <circle cx="51.5" cy="52.5" r="3.4" fill="#B98A46"/>
+</svg>
